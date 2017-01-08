@@ -1,6 +1,6 @@
 Welcome to the runningclouds wiki!
 
-Top 3 features:
+**Top 3 features:**
 
 1. Collect all halfmarathons across US and store it in a database
 
