@@ -5,11 +5,11 @@ Top 3 features:
 1. Collect all halfmarathons across US and store it in a database
 
 2. Show distance from "Use location" to the "Race";
-* best flight options, 
-*      car distance, 
-*      weather summary over years (to the date)
-*      FB friends in that city
-*      things todo in the city 
+       *      best flight options, 
+       *      car distance, 
+       *      weather summary over years (to the date)
+       *      FB friends in that city
+       *      things todo in the city 
 
 3. collect Athlinks summary - Races 
    States completed
