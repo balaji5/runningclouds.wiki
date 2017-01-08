@@ -4,7 +4,7 @@ Welcome to the runningclouds wiki!
 
 1. Collect all halfmarathons across US and store it in a database
 
-2. Show distance from "Use location" to the "Race";
+2. Show distance from "User location" to the "Race";
        *      best flight options, 
        *      car distance, 
        *      weather summary over years (to the date)
